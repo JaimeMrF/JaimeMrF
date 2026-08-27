@@ -3,18 +3,17 @@
 # `jaime@dev:~$ whoami`
 
 ### Jaime Alejandro Vega Barbosa
-
 **Systems Engineering Student · Full Stack Developer · Software Enthusiast**
 
-[![Email](https://img.shields.io/badge/Email-18181B?style=flat-square\&logo=gmail\&logoColor=white)](mailto:jaime.ja203@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/jaime-alejandro-vega-barbosa-9220b2302/)
-[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square\&logo=github\&logoColor=white)](https://github.com/JaimeMrF)
+[![Email](https://img.shields.io/badge/Email-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:jaime.ja203@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaime-alejandro-vega-barbosa-9220b2302/)
+[![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/JaimeMrF)
 
 </div>
 
----
+<br>
 
-### `~/about`
+```
 
 ┌──[jaime@dev]─[~]
 └─$ cat about.txt
@@ -23,7 +22,7 @@ Systems Engineering student at UNAB, interested in software
 development, backend systems, web technologies and infrastructure.
 
 I enjoy building things from scratch, understanding how systems
-work and experimenting with different technologies.
+work, and experimenting with different technologies.
 
 My approach:
 
@@ -38,26 +37,25 @@ Currently focused on:
     → Cloud Computing
     → Automation & AI
 
+```
 
----
+<br>
 
 ## `01` — About Me
 
 I'm **Jaime Alejandro Vega Barbosa**, a Systems Engineering student at **Universidad Autónoma de Bucaramanga (UNAB)**.
 
-I'm interested in software development and enjoy working across different layers of a system — from web interfaces and APIs to databases, operating systems, containers and cloud infrastructure.
+I'm interested in software development and enjoy working across every layer of a system — from web interfaces and APIs to databases, operating systems, containers, and cloud infrastructure.
 
-I like learning by building, experimenting with technologies and turning ideas into working projects.
-
-I'm particularly interested in understanding **how things work behind the interface**, rather than only using abstractions.
+I like learning by building: experimenting with technologies and turning ideas into working projects. I'm particularly drawn to understanding **how things work behind the interface**, rather than only using abstractions.
 
 > `Curiosity is part of the stack.`
 
----
+<br>
 
 ## `02` — Tech Stack
 
-### Languages
+**Languages**
 
 <p>
 <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB"/>
@@ -67,7 +65,7 @@ I'm particularly interested in understanding **how things work behind the interf
 <img src="https://img.shields.io/badge/SQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1"/>
 </p>
 
-### Frontend
+**Frontend**
 
 <p>
 <img src="https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26"/>
@@ -76,7 +74,7 @@ I'm particularly interested in understanding **how things work behind the interf
 <img src="https://img.shields.io/badge/Tailwind_CSS-18181B?style=flat-square&logo=tailwindcss&logoColor=06B6D4"/>
 </p>
 
-### Backend
+**Backend**
 
 <p>
 <img src="https://img.shields.io/badge/Node.js-18181B?style=flat-square&logo=node.js&logoColor=339933"/>
@@ -84,7 +82,7 @@ I'm particularly interested in understanding **how things work behind the interf
 <img src="https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=3776AB"/>
 </p>
 
-### Databases
+**Databases**
 
 <p>
 <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=4169E1"/>
@@ -92,7 +90,7 @@ I'm particularly interested in understanding **how things work behind the interf
 <img src="https://img.shields.io/badge/MongoDB-18181B?style=flat-square&logo=mongodb&logoColor=47A248"/>
 </p>
 
-### Infrastructure & Tools
+**Infrastructure & Tools**
 
 <p>
 <img src="https://img.shields.io/badge/Linux-18181B?style=flat-square&logo=linux&logoColor=FCC624"/>
@@ -103,95 +101,76 @@ I'm particularly interested in understanding **how things work behind the interf
 <img src="https://img.shields.io/badge/VS_Code-18181B?style=flat-square&logo=visualstudiocode&logoColor=007ACC"/>
 </p>
 
----
+<br>
 
 ## `03` — What I Work With
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Frontend
-
-React
-JavaScript
-HTML
-CSS
-Tailwind CSS
+**Frontend**
+- React
+- JavaScript
+- HTML / CSS
+- Tailwind CSS
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%">
-
-### Backend
-
-Node.js
-Express
-Python
-Java
-REST APIs
+**Backend**
+- Node.js
+- Express
+- Python
+- Java
+- REST APIs
 
 </td>
 </tr>
-
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### Databases
-
-PostgreSQL
-MySQL
-MongoDB
-SQL
+**Databases**
+- PostgreSQL
+- MySQL
+- MongoDB
+- SQL
 
 </td>
+<td width="50%" valign="top">
 
-<td width="50%">
-
-### Infrastructure
-
-Linux
-Docker
-AWS
-Git
-GitHub
+**Infrastructure**
+- Linux
+- Docker
+- AWS
+- Git / GitHub
 
 </td>
 </tr>
 </table>
 
----
+<br>
 
 ## `04` — Projects & Experiments
 
-I use GitHub as a place to experiment, learn and build.
+I use GitHub as a place to experiment, learn, and build. My repositories span:
 
-My repositories include projects and experiments involving:
+| Area | Focus |
+|---|---|
+| `Python` | Automation · Experiments · Utilities |
+| `JavaScript` | Web Development · Node.js |
+| `React` | Frontend · Interfaces · Components |
+| `Java / Kotlin` | Application Development |
+| `AI` | Experiments · Data · Generative AI |
+| `Systems` | Linux · Docker · Databases · APIs |
 
+Some projects are academic, some are experimental, and others exist simply because I wanted to understand a concept.
 
-┌─────────────────────────────────────────────────────────────┐
-│                                                             │
-│  Python          Automation · Experiments · Utilities       │
-│                                                             │
-│  JavaScript      Web Development · Node.js                   │
-│                                                             │
-│  React           Frontend · Interfaces · Components          │
-│                                                             │
-│  Java / Kotlin   Application Development                     │
-│                                                             │
-│  AI              Experiments · Data · Generative AI          │
-│                                                             │
-│  Systems         Linux · Docker · Databases · APIs           │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
-
-
-Some projects are academic, some experimental and others are simply things I build because I want to understand a concept.
-
----
+<br>
 
 ## `05` — Development Environment
 
+```
 
 $ neofetch
 
@@ -213,26 +192,24 @@ DATABASES:      PostgreSQL · MySQL · MongoDB
 TOOLS:          Git · GitHub · Docker
 CLOUD:          AWS
 
+```
 
----
+<br>
 
 ## `06` — Currently Learning
 
+```
 
-[████████████████████░░] Full Stack Development
+[████████████████████░░]  Full Stack Development
+[██████████████████░░░░]  Backend Architecture
+[█████████████████░░░░░]  Databases & SQL
+[████████████████░░░░░░]  Linux & Infrastructure
+[███████████████░░░░░░░]  Cloud & AWS
+[██████████████░░░░░░░░]  AI & Automation
 
-[██████████████████░░░░] Backend Architecture
+```
 
-[█████████████████░░░░░] Databases & SQL
-
-[████████████████░░░░░░] Linux & Infrastructure
-
-[███████████████░░░░░░░] Cloud & AWS
-
-[██████████████░░░░░░░░] AI & Automation
-
-
----
+<br>
 
 ## `07` — GitHub Activity
 
@@ -246,9 +223,11 @@ CLOUD:          AWS
 
 </div>
 
----
+<br>
 
 ## `08` — Contact
+
+```
 
 ┌──[jaime@dev]─[~/contact]
 └─$ echo "Let's build something."
@@ -257,6 +236,7 @@ Email     → jaime.ja203@gmail.com
 LinkedIn  → linkedin.com/in/jaime-alejandro-vega-barbosa-9220b2302
 GitHub    → github.com/JaimeMrF
 
+```
 
 <div align="center">
 
@@ -264,6 +244,6 @@ GitHub    → github.com/JaimeMrF
 
 ### `EOF`
 
-<sub>Built with curiosity, experimentation and a terminal.</sub>
+<sub>Built with curiosity, experimentation, and a terminal.</sub>
 
 </div>
